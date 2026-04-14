@@ -1,0 +1,158 @@
+<div class="dashboard-container">
+  <!-- Layout Sidebar -->
+  <aside class="sidebar glass">
+    <div class="logo-section">
+      <div class="logo-icon glass"><span class="material-icons">auto_awesome</span></div>
+      <div class="logo-text">
+        <h1 class="gradient-text">LifeOps</h1>
+        <p class="text-muted">Personal Intelligence</p>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <a class="nav-item active"><span class="material-icons">dashboard</span> Dashboard</a>
+      <a class="nav-item"><span class="material-icons">history_edu</span> Daily Logs</a>
+      <a class="nav-item"><span class="material-icons">bolt</span> Habit Pulse</a>
+      <a class="nav-item"><span class="material-icons">lightbulb</span> Suggestions</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-pill glass">
+        <div class="avatar">AM</div>
+        <div class="user-info">
+          <span class="user-name">Developer Mode</span>
+          <span class="status-dot"></span>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content Area -->
+  <main class="content-area">
+    <header class="top-bar">
+      <div class="header-titles">
+        <h2>Command Center</h2>
+        <p class="text-muted">Welcome back. Systems are operational.</p>
+      </div>
+
+      <div class="header-stats">
+        <div class="stat-pill glass">
+          <span class="material-icons text-success">done_all</span>
+          <span class="stat-value">12</span>
+          <span class="stat-label">Tasks</span>
+        </div>
+        <div class="stat-pill glass">
+          <span class="material-icons text-accent">local_fire_department</span>
+          <span class="stat-value">4d</span>
+          <span class="stat-label">Streak</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="dashboard-grid">
+      <!-- Left Column: Quick Actions & Habits -->
+      <section class="column-left">
+        <div class="card add-log-card">
+          <div class="card-header">
+            <h3><span class="material-icons">edit_note</span> Quick Log</h3>
+            <span class="badge badge-accent">Sync Active</span>
+          </div>
+          <div class="form-body">
+            <input type="text" [(ngModel)]="newLogTitle" placeholder="What's on your mind?">
+            <textarea [(ngModel)]="newLogContent" placeholder="Briefly describe your state or accomplishments..."></textarea>
+            
+            <div class="form-footer">
+              <div class="mood-selector">
+                <span class="text-sm">Current Mood</span>
+                <div class="mood-chips">
+                  @for (mood of moods; track mood) {
+                    <button class="mood-chip" 
+                            [class.active]="selectedMood === mood"
+                            (click)="selectedMood = mood"
+                            [title]="mood">
+                      {{ getMoodEmoji(mood) }}
+                    </button>
+                  }
+                </div>
+              </div>
+              <button class="btn btn-primary" (click)="addLog()">
+                <span class="material-icons">save</span> Log Entry
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card habit-card">
+          <h3>Habit Pulse</h3>
+          <div class="habit-list">
+            @for (habit of habits; track habit.id) {
+              <div class="habit-item glass" (click)="toggleHabit(habit.id)">
+                <div class="habit-info">
+                  <span class="habit-emoji">{{ habit.emoji }}</span>
+                  <div class="habit-text">
+                    <span class="habit-name">{{ habit.name }}</span>
+                    <span class="habit-count">{{ habit.completed }}/{{ habit.target }} per week</span>
+                  </div>
+                </div>
+                <div class="habit-progress">
+                  <div class="progress-bar">
+                    <div class="progress-bar-fill" [style.width.%]="getCompletionPercent(habit)"></div>
+                  </div>
+                </div>
+              </div>
+            }
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: Suggestions & Logs -->
+      <section class="column-right">
+        <div class="card suggestions-card">
+          <div class="card-header">
+            <h3>Intelligence Insights</h3>
+            <span class="badge badge-success">AI Active</span>
+          </div>
+          <div class="suggestions-list">
+            @for (s of suggestions; track s.id) {
+              <div class="suggestion-item">
+                <span class="material-icons s-icon">{{ s.icon }}</span>
+                <div class="s-content">
+                  <span class="s-category">{{ s.category }} • {{ s.type }}</span>
+                  <p>{{ s.message }}</p>
+                </div>
+              </div>
+            }
+          </div>
+        </div>
+
+        <div class="recent-logs-section">
+          <h3>Recent Synced Logs</h3>
+          <div class="logs-timeline">
+            @for (log of logs; track log.id) {
+              <div class="log-entry glass">
+                <div class="log-metadata">
+                  <span class="mood-emoji">{{ getMoodEmoji(log.mood) }}</span>
+                  <div class="log-titles">
+                    <h4>{{ log.title }}</h4>
+                    <span class="text-muted">{{ log.createdDate | date:'shortTime' }} • {{ log.createdDate | date:'mediumDate' }}</span>
+                  </div>
+                  <button class="btn-icon" (click)="deleteLog(log.id)">
+                    <span class="material-icons">delete</span>
+                  </button>
+                </div>
+                <p class="log-content">{{ log.content }}</p>
+                <div class="log-tags">
+                  @for (tag of log.tags; track tag) {
+                    <span class="tag">#{{ tag }}</span>
+                  }
+                </div>
+              </div>
+            }
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast" *ngIf="showToast">{{ toastMessage }}</div>
+</div>

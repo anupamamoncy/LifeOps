@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "AqAE+9KG499tmL/3orQF1Q4C5h5e6wB9gmgMv6kd8QA=",
+  "Source": "LifeOps.API",
+  "BasePath": "_content/LifeOps.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

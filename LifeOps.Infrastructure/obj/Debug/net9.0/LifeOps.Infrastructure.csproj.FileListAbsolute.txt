@@ -1,0 +1,17 @@
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\bin\Debug\net9.0\LifeOps.Infrastructure.deps.json
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\bin\Debug\net9.0\LifeOps.Infrastructure.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\bin\Debug\net9.0\LifeOps.Infrastructure.pdb
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\bin\Debug\net9.0\LifeOps.Application.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\bin\Debug\net9.0\LifeOps.Domain.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\bin\Debug\net9.0\LifeOps.Application.pdb
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\bin\Debug\net9.0\LifeOps.Domain.pdb
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\LifeOps.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\LifeOps.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\LifeOps.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\LifeOps.Infrastructure.AssemblyInfo.cs
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\LifeOps.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\LifeOps..71459314.Up2Date
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\LifeOps.Infrastructure.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\refint\LifeOps.Infrastructure.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\LifeOps.Infrastructure.pdb
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\ref\LifeOps.Infrastructure.dll

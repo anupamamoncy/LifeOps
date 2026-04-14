@@ -1,0 +1,11 @@
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\bin\Debug\net9.0\LifeOps.Domain.deps.json
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\bin\Debug\net9.0\LifeOps.Domain.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\bin\Debug\net9.0\LifeOps.Domain.pdb
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug\net9.0\LifeOps.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug\net9.0\LifeOps.Domain.AssemblyInfoInputs.cache
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug\net9.0\LifeOps.Domain.AssemblyInfo.cs
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug\net9.0\LifeOps.Domain.csproj.CoreCompileInputs.cache
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug\net9.0\LifeOps.Domain.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug\net9.0\refint\LifeOps.Domain.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug\net9.0\LifeOps.Domain.pdb
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug\net9.0\ref\LifeOps.Domain.dll

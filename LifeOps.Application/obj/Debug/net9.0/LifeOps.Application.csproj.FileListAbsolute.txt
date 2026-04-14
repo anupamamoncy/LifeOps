@@ -1,0 +1,15 @@
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\bin\Debug\net9.0\LifeOps.Application.deps.json
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\bin\Debug\net9.0\LifeOps.Application.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\bin\Debug\net9.0\LifeOps.Application.pdb
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\bin\Debug\net9.0\LifeOps.Domain.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\bin\Debug\net9.0\LifeOps.Domain.pdb
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\LifeOps.Application.csproj.AssemblyReference.cache
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\LifeOps.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\LifeOps.Application.AssemblyInfoInputs.cache
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\LifeOps.Application.AssemblyInfo.cs
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\LifeOps.Application.csproj.CoreCompileInputs.cache
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\LifeOps..6DD1A0DE.Up2Date
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\LifeOps.Application.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\refint\LifeOps.Application.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\LifeOps.Application.pdb
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\ref\LifeOps.Application.dll
