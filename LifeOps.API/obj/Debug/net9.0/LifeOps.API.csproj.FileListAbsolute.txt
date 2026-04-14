@@ -51,3 +51,5 @@ C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.API\obj\Debug\ne
 C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.API\obj\Debug\net9.0\LifeOps.API.pdb
 C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.API\obj\Debug\net9.0\LifeOps.API.genruntimeconfig.cache
 C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.API\obj\Debug\net9.0\ref\LifeOps.API.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.API\obj\Debug\net9.0\LifeOps.API.sourcelink.json
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.API\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt

@@ -13,3 +13,4 @@ C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\
 C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\refint\LifeOps.Application.dll
 C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\LifeOps.Application.pdb
 C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\ref\LifeOps.Application.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Application\obj\Debug\net9.0\LifeOps.Application.sourcelink.json

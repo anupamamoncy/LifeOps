@@ -15,3 +15,4 @@ C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\o
 C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\refint\LifeOps.Infrastructure.dll
 C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\LifeOps.Infrastructure.pdb
 C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\ref\LifeOps.Infrastructure.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Infrastructure\obj\Debug\net9.0\LifeOps.Infrastructure.sourcelink.json

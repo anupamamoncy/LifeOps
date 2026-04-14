@@ -9,3 +9,4 @@ C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug
 C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug\net9.0\refint\LifeOps.Domain.dll
 C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug\net9.0\LifeOps.Domain.pdb
 C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug\net9.0\ref\LifeOps.Domain.dll
+C:\Users\anupama.mt\.gemini\antigravity\scratch\LifeOps\LifeOps.Domain\obj\Debug\net9.0\LifeOps.Domain.sourcelink.json
